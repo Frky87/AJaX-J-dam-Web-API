@@ -43,49 +43,39 @@
 
 // Kelas FETCHHHH #2
 
-const loadPeople = async () => {
-	try {
-		const res = await fetch('https://swapi.dev/api/peoplejkdge/1'); //contoh untuk error
-		const data = await res.json();
-		console.log(data);
-		const res2 = await fetch('https://swapi.dev/api/people/2');
-		const data2 = await res2.json();
-		console.log(data2);
-	} catch (err) {
-		console.log('error', err);
-	}
-};
-
-loadPeople();
-
-// axios
-// 	.get('https://swapi.dev/api/people123/1')
-// 	.then((res) => {
-// 		console.log(res.data);
-// 	})
-// 	.catch((err) => {
-// 		console.log(err);
-// 		alert(err.message);
-// 	});
-
-// axios
-// 	.get('https://swapi.dev/api/people123/1')
-// 	.then((res) => {
-// 		console.log(res.data);
-// 	})
-// 	.catch((err) => {
-// 		console.log(err);
-// 		alert(err.message);
-// 	});
-
-// const getPeople = async (id) => {
+// const loadPeople = async () => {
 // 	try {
-// 		const res = await axios.get(`https://swapi.dev/api/people/${id}`);
-// 		console.log(res.data);
-// 	} catch (error) {
-// 		console.log(error);
-// 		console.log(error.message);
-// 		console.log(error.response.status);
-// 		console.log(error.response.data);
+// 		const res = await fetch('https://swapi.dev/api/peoplejkdge/1'); //contoh untuk error
+// 		const data = await res.json();
+// 		console.log(data);
+// 		const res2 = await fetch('https://swapi.dev/api/people/2');
+// 		const data2 = await res2.json();
+// 		console.log(data2);
+// 	} catch (err) {
+// 		console.log('error', err);
 // 	}
 // };
+
+// loadPeople();
+
+// axios
+// 	.get('https://swapi.dev/api/people123/1')
+// 	.then((res) => {
+// 		console.log(res.data);
+// 	})
+// 	.catch((err) => {
+// 		console.log(err);
+// 		alert(err.message);
+// 	});
+
+const getPeople = async (id) => {
+	try {
+		const res = await axios.get(`https://swapi.dev/api/people/${id}`);
+		console.log(res.data);
+	} catch (error) {
+		console.log(error);
+		console.log(error.message);
+		console.log(error.response.status);
+		console.log(error.response.data);
+	}
+};
